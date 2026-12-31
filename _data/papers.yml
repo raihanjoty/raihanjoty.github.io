@@ -9634,3 +9634,159 @@
        year = {2026}
       }
       
+  -
+    layout: paper
+    paper-type: inproceedings #changes display of reference in paper list
+    year: 2027
+    selected: no
+    title: >
+      Learning Generalizable Behaviors for Terminal Agents
+    authors: Yihang Yao, Bo Pang, Xuan-Phi Nguyen, Ding Zhao, Shafiq Joty, and Semih Yavuz
+    id: Yao27-ICLR
+    img: Yao27-ICLR-fig
+    slides: media/Yao27-ICLR-slides.pdf
+    code: #e.g. github.com/project
+    errata: #if you have errata, insert here
+    venue: conference
+    booktitle: >
+      International Conference on Learning Representations (ICLR)
+    doc-url: https://arxiv.org/abs/2608.22631
+    bibtex: >
+      @inproceedings{Yao27-ICLR,
+       author = {Yihang Yao and Bo Pang and Xuan-Phi Nguyen and Ding Zhao and Shafiq Joty and Semih Yavuz},
+       booktitle = {International Conference on Learning Representations (ICLR)},
+       title = {Learning Generalizable Behaviors for Terminal Agents},
+       url = {https://arxiv.org/abs/2608.22631},
+       year = {2027}
+      }
+      
+  -
+    layout: paper
+    paper-type: inproceedings #changes display of reference in paper list
+    year: 2027
+    selected: no
+    title: >
+      Flattening Every Memory Peak in Long-Context Mixture-of-Experts Training
+    authors: Shrey Pandit, Xuan-Phi Nguyen, Yiran Zhao, and Shafiq Joty
+    id: Pandit27-ICLR
+    img: Pandit27-ICLR-fig
+    slides: media/Pandit27-ICLR-slides.pdf
+    code: #e.g. github.com/project
+    errata: #if you have errata, insert here
+    venue: conference
+    booktitle: >
+      International Conference on Learning Representations (ICLR)
+    doc-url: https://arxiv.org/abs/2609.14306
+    bibtex: >
+      @inproceedings{Pandit27-ICLR,
+       author = {Shrey Pandit and Xuan-Phi Nguyen and Yiran Zhao and Shafiq Joty},
+       booktitle = {International Conference on Learning Representations (ICLR)},
+       title = {Flattening Every Memory Peak in Long-Context {Mixture-of-Experts} Training},
+       url = {https://arxiv.org/abs/2609.14306},
+       year = {2027}
+      }
+      
+  -
+    layout: paper
+    paper-type: inproceedings #changes display of reference in paper list
+    year: 2027
+    selected: no
+    title: >
+      Privileged Likelihood Is Not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation
+    authors: Xuan-Phi Nguyen, Zeyu Leo, Yang Li, Shrey Pandit, Yiran Zhao, Anurag Koul, and Shafiq Joty
+    id: Nguyen27-ICLR
+    img: Nguyen27-ICLR-fig
+    slides: media/Nguyen27-ICLR-slides.pdf
+    code: #e.g. github.com/project
+    errata: #if you have errata, insert here
+    venue: conference
+    booktitle: >
+      International Conference on Learning Representations (ICLR)
+    doc-url: https://arxiv.org/abs/2608.09263
+    bibtex: >
+      @inproceedings{Nguyen27-ICLR,
+       author = {Xuan-Phi Nguyen and Zeyu Leo Liu and Yang Li and Shrey Pandit and Yiran Zhao and Anurag Koul and Shafiq Joty},
+       booktitle = {International Conference on Learning Representations (ICLR)},
+       title = {Privileged Likelihood Is Not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation},
+       url = {https://arxiv.org/abs/2608.09263},
+       year = {2027}
+      }
+      
+  -
+    layout: paper
+    paper-type: inproceedings #changes display of reference in paper list
+    year: 2027
+    selected: no
+    title: >
+      EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?
+    authors: Zixuan Ke, Vaidehi Patil, Haizhou Shi, Yang Li, Ye Liu, Sarath Shekkizhar, Anurag Koul, Jiayu Wang, Xuan-Phi Nguyen, Semih Yavuz, Mohit Bansal, and Shafiq Joty
+    id: Ke27-ICLR
+    img: Ke27-ICLR-fig
+    slides: media/Ke27-ICLR-slides.pdf
+    code: #e.g. github.com/project
+    errata: #if you have errata, insert here
+    venue: conference
+    booktitle: >
+      International Conference on Learning Representations (ICLR)
+    doc-url: https://arxiv.org/abs/2609.04280
+    bibtex: >
+      @inproceedings{Ke27-ICLR,
+       author = {Zixuan Ke and Vaidehi Patil and Haizhou Shi and Yang Li and Ye Liu and Sarath Shekkizhar and Anurag Koul and Jiayu Wang and Xuan-Phi Nguyen and Semih Yavuz and Mohit Bansal and Shafiq Joty},
+       booktitle = {International Conference on Learning Representations (ICLR)},
+       title = {{EvoHarnessBench}: Can Your Agents Keep Pace with an Evolving Harness?},
+       url = {https://arxiv.org/abs/2609.04280},
+       year = {2027}
+      }
+      
+  -
+    layout: paper
+    paper-type: inproceedings #changes display of reference in paper list
+    year: 2027
+    selected: no
+    title: >
+      Just-in-Time Memory: Learning to Curate Task-Adaptive Memory for LLM Agents
+    authors: Yefan Zhou, Yang Li, Zeyu Leo, Semih Yavuz, and Shafiq Joty
+    id: Zhou27-ICLR
+    img: Zhou27-ICLR-fig
+    slides: media/Zhou27-ICLR-slides.pdf
+    code: #e.g. github.com/project
+    errata: #if you have errata, insert here
+    venue: conference
+    booktitle: >
+      International Conference on Learning Representations (ICLR)
+    doc-url: https://arxiv.org/abs/2609.27334
+    bibtex: >
+      @inproceedings{Zhou27-ICLR,
+       author = {Yefan Zhou and Yang Li and Zeyu Leo Liu and Semih Yavuz and Shafiq Joty},
+       booktitle = {International Conference on Learning Representations (ICLR)},
+       title = {Just-in-Time Memory: Learning to Curate Task-Adaptive Memory for {LLM} Agents},
+       url = {https://arxiv.org/abs/2609.27334},
+       year = {2027}
+      }
+      
+  -
+    layout: paper
+    paper-type: inproceedings #changes display of reference in paper list
+    year: 2027
+    selected: no
+    title: >
+      U2: Can Models Learn to Ask the Unseen and the Unsolvable?
+    authors: Yiran Zhao, Xuan-Phi Nguyen, Shrey Pandit, and Shafiq Joty
+    id: Zhao27-ICLR
+    img: Zhao27-ICLR-fig
+    slides: media/Zhao27-ICLR-slides.pdf
+    code: #e.g. github.com/project
+    errata: #if you have errata, insert here
+    venue: conference
+    booktitle: >
+      International Conference on Learning Representations (ICLR)
+    doc-url: https://openreview.net/forum?id=l8tEyXhOG6
+    bibtex: >
+      @inproceedings{Zhao27-ICLR,
+       author = {Yiran Zhao and Xuan-Phi Nguyen and Shrey Pandit and Shafiq Joty},
+       booktitle = {International Conference on Learning Representations (ICLR)},
+       title = {{U2}: Can Models Learn to Ask the Unseen and the Unsolvable?},
+       url = {https://openreview.net/forum?id=l8tEyXhOG6},
+       year = {2027}
+      }
+      
